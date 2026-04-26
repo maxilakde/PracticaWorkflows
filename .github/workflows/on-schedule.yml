@@ -4,6 +4,8 @@ on:
   schedule:
     # Cada 5 minutos (UTC)
     - cron: "*/5 * * * *"
+  # Misma lógica que schedule; útil para probar sin esperar al cron
+  workflow_dispatch:
 
 jobs:
   demo:
