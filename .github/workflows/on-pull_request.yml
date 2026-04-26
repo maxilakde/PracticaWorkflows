@@ -1,0 +1,12 @@
+name: "Trigger: pull_request"
+
+on:
+  pull_request:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evento pull_request
+        run: |
+          echo "Pull request detectado"

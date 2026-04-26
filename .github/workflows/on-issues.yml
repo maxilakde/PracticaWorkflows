@@ -1,0 +1,12 @@
+name: "Trigger: issues"
+
+on:
+  issues:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evento issues
+        run: |
+          echo "Nuevo issue creado"

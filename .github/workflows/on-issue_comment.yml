@@ -1,0 +1,12 @@
+name: "Trigger: issue_comment"
+
+on:
+  issue_comment:
+
+jobs:
+  demo:
+    if: github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comentario en pull request
+        run: echo "Comentario en PR detectado"

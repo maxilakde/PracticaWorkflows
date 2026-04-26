@@ -1,0 +1,13 @@
+name: "Trigger: schedule"
+
+on:
+  schedule:
+    # Cada 5 minutos (UTC)
+    - cron: "*/5 * * * *"
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evento programado
+        run: echo "Ejecución programada"

@@ -1,0 +1,22 @@
+name: "Trigger: workflow_dispatch"
+
+on:
+  workflow_dispatch:
+    inputs:
+      nivel_alerta:
+        description: "Nivel de alerta"
+        required: true
+        type: choice
+        default: medio
+        options:
+          - bajo
+          - medio
+          - alto
+          - crítico
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Valor de nivel de alerta
+        run: echo "Nivel de alerta seleccionado: ${{ github.event.inputs.nivel_alerta }}"

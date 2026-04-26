@@ -1,0 +1,12 @@
+name: "Trigger: push"
+
+on:
+  push:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Evento push
+        run: |
+          echo "Workflow activado por push"
